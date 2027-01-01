@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Ukibadilisha jina la shamba, badilisha pia hapa (linaonekana ukishare link) -->
+<title>BINKHALID CHICKEN SHOP — Tanga | Broiler wa 3kg+</title>
+<meta name="description" content="Broiler waliofugwa kwa mfumo wa kienyeji miezi 3, kilo 3 na zaidi. TZS 30,000. Agiza Tanga kwa WhatsApp.">
+<meta property="og:title" content="BINKHALID CHICKEN SHOP — Tanga">
+<meta property="og:description" content="Broiler wa kilo 3+, waliofugwa kienyeji miezi 3. Agiza kwa WhatsApp.">
+<meta name="theme-color" content="#1B5E20">
+<link rel="icon" type="image/jpeg" href="data:,">
+<style>
+:root{
+  --green:#1B5E20; --green-d:#0F3D14; --amber:#F59E0B; --amber-d:#D97706;
+  --cream:#FFFBEB; --white:#fff; --ink:#1F2A1F; --muted:#5F6B5F; --line:#EFE6C9;
+  --shadow:0 4px 18px rgba(27,60,20,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;padding-bottom:110px}
+body.locked{overflow:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+[hidden]{display:none!important}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* Kichwa cha ukurasa */
+header{position:sticky;top:0;z-index:20;background:var(--green);color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:.95rem;line-height:1.2;text-decoration:none}
+.logo{width:40px;height:40px;flex:none;border-radius:12px;overflow:hidden}
+.call{flex:none;background:var(--amber);color:#1F1600;font-weight:800;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:.9rem}
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 0}
+.trust li{font-size:.78rem;font-weight:700;color:var(--green);background:#EEF6EC;border-radius:999px;padding:5px 11px}
+
+/* Hero */
+.hero{background:radial-gradient(circle at 85% 10%,rgba(245,158,11,.35),transparent 45%),linear-gradient(160deg,var(--green),var(--green-d));color:#fff;padding:40px 0 46px;text-align:center;border-radius:0 0 28px 28px}
+.feature{max-width:440px;margin:0 auto 20px;aspect-ratio:5/4;border:3px solid var(--amber);border-radius:24px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.ph{background:#FFF3CF}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph.empty::after{content:"Kuku wa Nyama";display:grid;place-items:center;height:100%;color:var(--green);font-weight:800}
+.logo.empty::after{content:"BK";font-size:.8rem}
+.kicker{display:inline-block;margin:10px 0 14px;font-size:.8rem;font-weight:700;color:#FFE2A8;border:1px solid rgba(255,226,168,.5);border-radius:999px;padding:5px 13px}
+h1{font-size:clamp(1.7rem,6vw,2.9rem);line-height:1.18;max-width:780px;margin:0 auto 14px;letter-spacing:-.02em}
+.hero p{max-width:560px;margin:0 auto 24px;opacity:.92}
+.actions{display:flex;flex-direction:column;gap:12px;max-width:340px;margin:0 auto}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:0;border-radius:14px;padding:15px 22px;font-weight:800;text-decoration:none;min-height:50px}
+.btn-amber{background:var(--amber);color:#1F1600;box-shadow:0 8px 20px rgba(245,158,11,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.65)}
+
+/* Bidhaa */
+section{padding-top:44px;scroll-margin-top:62px}
+h2{font-size:1.6rem;color:var(--green);text-align:center;line-height:1.25}
+.sub{text-align:center;color:var(--muted);margin:6px auto 20px;max-width:520px}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{border:2px solid var(--green);background:#fff;color:var(--green);border-radius:999px;padding:8px 16px;font-weight:700;min-height:42px}
+.chip[aria-pressed="true"]{background:var(--green);color:#fff}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:var(--white);border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:10px}
+.photo{margin:-18px -18px 2px;aspect-ratio:4/3;overflow:hidden;border-radius:19px 19px 0 0}
+.tag{font-size:.7rem;font-weight:800;color:var(--amber-d);text-transform:uppercase;letter-spacing:.04em}
+.card h3{font-size:1.05rem;line-height:1.3}
+.desc{font-size:.9rem;color:var(--muted);flex:1}
+.price{font-size:1.4rem;font-weight:900;color:var(--green)}
+.price small{font-size:.8rem;font-weight:600;color:var(--muted)}
+.row{display:flex;gap:10px;align-items:center}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;flex:none}
+.qty button{width:42px;height:44px;border:0;background:var(--cream);font-size:1.3rem;font-weight:800;color:var(--green)}
+.qty output{min-width:38px;text-align:center;font-weight:800}
+.add{flex:1;border:0;border-radius:12px;background:var(--green);color:#fff;font-weight:800;min-height:46px;padding:8px 10px;line-height:1.2}
+.add.done{background:var(--amber);color:#1F1600}
+
+/* Kwa nini sisi */
+.why{display:grid;gap:14px;margin-top:20px}
+.why article{background:#fff;border-radius:18px;padding:20px;box-shadow:var(--shadow);border-top:4px solid var(--amber)}
+.why span{font-size:2rem}
+.why h3{color:var(--green);margin:4px 0}
+.why p{color:var(--muted);font-size:.93rem}
+.cta{margin-top:24px;background:var(--green);color:#fff;border-radius:22px;padding:28px 18px;text-align:center}
+.cta p{margin:4px 0 18px;opacity:.9}
+footer{margin-top:40px;text-align:center;padding:24px 16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer strong{color:var(--green)}
+.credit{margin-top:14px;font-size:.75rem;opacity:.75}
+
+/* Upau wa oda */
+.bar{position:fixed;z-index:30;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:620px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--green-d);color:#fff;border:0;border-radius:18px;padding:12px 12px 12px 18px;box-shadow:0 10px 30px rgba(0,0,0,.3);text-align:left}
+.bar small{display:block;opacity:.85;font-size:.8rem}
+.bar b{font-size:1.05rem}
+.bar .go{flex:none;background:var(--amber);color:#1F1600;font-weight:800;border-radius:12px;padding:11px 14px;font-size:.9rem}
+
+/* Droo ya kukamilisha oda */
+.overlay{position:fixed;inset:0;z-index:40;background:rgba(10,25,10,.55);display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--cream);width:100%;max-width:560px;max-height:92vh;max-height:92dvh;overflow-y:auto;border-radius:24px 24px 0 0;padding:0 16px calc(22px + env(safe-area-inset-bottom))}
+.head{position:sticky;top:0;background:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:16px 0 10px;z-index:1}
+.close{width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:var(--shadow);font-size:1.4rem}
+.box{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:6px 14px;margin-bottom:16px}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.line div:first-child{flex:1;font-size:.9rem;font-weight:700}
+.line small{display:block;font-weight:500;color:var(--muted)}
+.line .qty button{width:36px;height:36px}
+.total{display:flex;justify-content:space-between;padding:12px 0;font-weight:900;color:var(--green)}
+.note{font-size:.8rem;color:var(--muted);padding-bottom:8px}
+label.field{display:block;font-weight:700;font-size:.9rem;margin-bottom:14px}
+label.field input{display:block;width:100%;margin-top:5px;padding:13px;border:1.5px solid #D9CFA8;border-radius:12px;background:#fff;font-size:1rem}
+fieldset{border:0;margin-bottom:14px}
+legend{font-weight:700;font-size:.9rem;margin-bottom:6px}
+.opt{display:flex;gap:10px;align-items:center;background:#fff;border:1.5px solid #D9CFA8;border-radius:12px;padding:12px;margin-bottom:8px;font-size:.92rem}
+.opt:has(input:checked){border-color:var(--green);background:#F1F8EF}
+.opt input{accent-color:var(--green);width:18px;height:18px;flex:none}
+.error{color:#B91C1C;font-weight:700;font-size:.88rem;margin-bottom:10px}
+.send{width:100%;background:#1B5E20;color:#fff;font-size:1.05rem}
+.clear{width:100%;background:none;border:0;color:var(--muted);text-decoration:underline;padding:14px}
+.toast{position:fixed;z-index:50;top:74px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:12px;font-size:.88rem;font-weight:700;width:max-content;max-width:92vw;text-align:center}
+
+@media (min-width:620px){
+  .grid{grid-template-columns:1fr 1fr}
+  .actions{flex-direction:row;max-width:560px;justify-content:center}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .brand{font-size:1.1rem}
+}
+@media (min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}.overlay{align-items:center}.sheet{border-radius:24px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="logo ph"><img data-photo alt="" width="40" height="40" onerror="noImg(this)"></span><span data-name></span></a>
+    <a class="call" data-call>📞 Piga Simu</a>
+  </div>
+</header>
+
+<div class="trust">
+  <ul class="wrap">
+    <li>🌿 Wamefugwa Kienyeji Miezi 3</li>
+    <li>⚖️ Kilo 3 na Zaidi (3kg+)</li>
+    <li>✅ Maandalizi Safi na ya Kisasa</li>
+    <li>🛵 Delivery Tanga</li>
+  </ul>
+</div>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <figure class="feature ph">
+        <img data-photo alt="Kuku wa nyama (broiler) mweupe mwenye afya" width="1200" height="960" fetchpriority="high" onerror="noImg(this)">
+      </figure>
+      <div class="kicker">📍 BINKHALID CHICKEN SHOP, Tanga</div>
+      <h1>Broiler Waliofugwa Kienyeji Miezi 3, Kilo 3+ — Agiza Sasa Tukuletee!</h1>
+      <p>Kuku wetu wa nyama wanafugwa kwa mfumo wa kienyeji kwa miezi 3 kamili, wakiwa na afya njema. Nyama tamu na ngumu kama ya kuku wa kienyeji halisi, iliyoandaliwa kwa usafi.</p>
+      <div class="actions">
+        <a class="btn btn-amber" href="#bidhaa">🛒 Chagua Bidhaa Hapa Chini</a>
+        <a class="btn btn-ghost" data-ask target="_blank" rel="noopener">💬 Uliza WhatsApp Moja kwa Moja</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="bidhaa" class="wrap">
+    <h2>Kuku Wetu wa Nyama</h2>
+    <p class="sub">Weka idadi, bonyeza “Ongeza Kwenye Oda”, kisha kamilisha oda yako hapo chini.</p>
+    <div class="filters" role="group" aria-label="Chuja bidhaa">
+      <button class="chip" data-filter="zote" aria-pressed="true">Zote</button>
+      <button class="chip" data-filter="rejareja" aria-pressed="false">Rejareja</button>
+      <button class="chip" data-filter="jumla" aria-pressed="false">Jumla</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="wrap">
+    <h2>Kwa Nini Utuchague?</h2>
+    <div class="why">
+      <article><span aria-hidden="true">🌿</span><h3>Nyama Tamu na Ngumu</h3><p>Miezi 3 kamili ya ufugaji wa mfumo wa kienyeji: ladha ya asili, nyama imara na uzito wa kilo 3 na zaidi.</p></article>
+      <article><span aria-hidden="true">🧼</span><h3>Usafi wa Hali ya Juu</h3><p>Kuku wenye afya njema, wanaochinjwa na kusafishwa kwa uangalifu na usafi.</p></article>
+      <article><span aria-hidden="true">🛵</span><h3>Delivery ya Haraka Tanga</h3><p>Chumbageni, Ngamiani, Raskazone, Sahare na maeneo mengine. Tunakuletea hadi mlangoni.</p></article>
+      <article><span aria-hidden="true">🎉</span><h3>Oda za Sherehe na Migahawa</h3><p>Harusi, sherehe, hoteli na migahawa: tunapokea oda za jumla kuanzia kuku 5, TZS 30,000 kwa kila kuku.</p></article>
+    </div>
+    <div class="cta">
+      <h3>Una sherehe au biashara ya chakula?</h3>
+      <p>Tupigie tupange oda yako mapema.</p>
+      <a class="btn btn-amber" data-call>📞 Piga Simu Sasa</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong data-name></strong>
+  <div data-address></div>
+  <div>Simu: <a data-call data-phone></a></div>
+  <div>© <span id="year"></span> Haki zote zimehifadhiwa.</div>
+  <div class="credit">Jukwaa hili limetengenezwa na Sakhy Web &amp; Digital</div>
+</footer>
+
+<button class="bar" id="bar" hidden>
+  <span><small id="barCount"></small><b id="barTotal"></b></span>
+  <span class="go">Kamilisha Oda →</span>
+</button>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="head">
+      <h2 id="sheetTitle">Kamilisha Oda</h2>
+      <button class="close" id="close" aria-label="Funga">×</button>
+    </div>
+    <div class="box" id="summary"></div>
+    <form id="form" novalidate>
+      <label class="field">Jina la Mteja
+        <input id="cName" autocomplete="name" placeholder="Mfano: Asha Juma">
+      </label>
+      <fieldset>
+        <legend>Utapokeaje oda?</legend>
+        <label class="opt"><input type="radio" name="mode" value="delivery" checked> 🛵 Niletewe Nyumbani (Delivery)</label>
+        <label class="opt"><input type="radio" name="mode" value="pickup"> 🏪 Nitafuata Shambani/Dukani (Pickup)</label>
+      </fieldset>
+      <label class="field" id="areaField">Mtaa / Eneo la Kuletewa
+        <input id="cArea" list="areas" placeholder="Mfano: Raskazone, karibu na...">
+        <datalist id="areas"></datalist>
+      </label>
+      <fieldset>
+        <legend>Njia ya Malipo</legend>
+        <label class="opt"><input type="radio" name="pay" value="Lipa Ukipokea (Cash on Delivery)" checked> 💵 Lipa Ukipokea (Cash on Delivery)</label>
+        <label class="opt"><input type="radio" name="pay" value="Lipa Kwa Simu (M-Pesa / Mixx by Yas / Airtel Money)"> 📱 Lipa Kwa Simu (M-Pesa / Mixx by Yas / Airtel Money)</label>
+      </fieldset>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="btn send" type="submit">💬 Tuma Oda WhatsApp Sasa</button>
+      <p class="note" style="text-align:center;padding-top:8px">WhatsApp itafunguka. Bonyeza “Send” ili oda itufikie.</p>
+      <button class="clear" type="button" id="clear">Futa oda yote</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+/* Picha ya kuku (imehifadhiwa ndani ya faili hili). Kubadilisha: weka jina la faili, mf. "kuku1.jpg" */
+const PICHA = "data:image/jpeg;base64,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
